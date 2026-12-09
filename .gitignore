@@ -1,0 +1,15 @@
+# Environment & credential lokal/hosting (JANGAN di-commit ke GitHub)
+config/env.php
+.env
+
+# Database & session sementara lokal
+database/vocabify.sqlite
+database/sessions/*
+!database/sessions/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
